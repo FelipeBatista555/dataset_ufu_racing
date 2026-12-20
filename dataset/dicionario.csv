@@ -1,0 +1,12 @@
+measurement,field,unidade,canal_speeduino,conversao
+motor,rpm,rpm,RPM,
+motor,map,kPa,MAP,
+motor,tps,%,TPS,
+motor,lambda,adimensional,Lambda,
+motor,coolant,°C,CLT,
+motor,iat,°C,IAT,
+motor,oil_pressure,bar,Oil Pressure,"PSI x 0,0689476"
+motor,fuel_pressure,bar,Fuel Pressure,"PSI x 0,0689476"
+motor,ventoinha,0/1,Fan,
+eletrico,battery_voltage,V,Battery V,
+dinamica,speed,km/h,Wheel Speed _kph,

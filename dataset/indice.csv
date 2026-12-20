@@ -1,0 +1,10 @@
+arquivo,tipo,linhas,nota
+logreal_2026-07-26_20-12-58,reais,14302,log real; 7 linhas descartadas (tempo inválido ou zeradas no fim)
+logreal_2026-07-26_20-22-08,reais,5576,log real; 15 linhas descartadas (tempo inválido ou zeradas no fim)
+logreal_2026-07-26_20-22-36,reais,7440,log real; 5 linhas descartadas (tempo inválido ou zeradas no fim)
+logreal_2026-07-26_20-33-56,reais,5589,log real; 1 linhas descartadas (tempo inválido ou zeradas no fim)
+transitorio_superaquecimento,sinteticos,1800,água sobe de 88 a 110 °C em 120 s; alarme deve disparar ao passar 105 °C por 2 s
+transitorio_pressao_oleo,sinteticos,1200,"óleo cai para 0,6 bar entre 40 e 46 s com RPM acima de 3.000; alarme deve disparar"
+transitorio_bateria,sinteticos,1350,"queda de 2,5 s para 10,5 V (não deve alarmar) e de 8 s para 11,4 V (deve alarmar)"
+transitorio_lambda_pobre,sinteticos,900,"lambda 1,12 com TPS 90% por 3 s; alerta de mistura pobre deve aparecer"
+transitorio_perda_pacotes,sinteticos,789,10 % de pacotes perdidos ao acaso e dois buracos de 1 s; o painel não deve travar
